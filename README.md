@@ -8,13 +8,21 @@
 
 <br/>
 
+**[ Русский ](README.md)** &nbsp;|&nbsp; **[ English ](README_EN.md)**
+
+<br/>
+
+[![CI](https://github.com/joycecurcirt539-dot/MirrlyBench/actions/workflows/ci.yml/badge.svg)](https://github.com/joycecurcirt539-dot/MirrlyBench/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/badge/Релиз-v1.0.0-1E293B?logo=github&logoColor=00E676)](https://github.com/joycecurcirt539-dot/MirrlyBench/releases)
+[![Downloads](https://img.shields.io/github/downloads/joycecurcirt539-dot/MirrlyBench/total?color=1E293B&logo=github&logoColor=0088CC)](https://github.com/joycecurcirt539-dot/MirrlyBench/releases)
+[![Stars](https://img.shields.io/github/stars/joycecurcirt539-dot/MirrlyBench?color=1E293B&logo=github&logoColor=F5A623)](https://github.com/joycecurcirt539-dot/MirrlyBench/stargazers)
+<br/>
 [![Android](https://img.shields.io/badge/Android-8.0%2B_(API_26%2B)-1E293B?logo=android&logoColor=3DDC84)](app/build.gradle.kts)
 [![Kotlin](https://img.shields.io/badge/Kotlin_%26_Compose-Jetpack_UI-1E293B?logo=kotlin&logoColor=7F52FF)](app/src/main/java/com/mirrly/bench)
 [![Rust](https://img.shields.io/badge/Rust-JNI_%26_CLI-1E293B?logo=rust&logoColor=DEA584)](desktop/Cargo.toml)
 [![Desktop](https://img.shields.io/badge/Desktop-Windows_%7C_Linux_%7C_macOS-1E293B?logo=windows&logoColor=0078D6)](desktop/src/main.rs)
 <br/>
 [![ABI](https://img.shields.io/badge/Android_ABI-arm64--v8a-1E293B?logo=cplusplus&logoColor=00599C)](#4-мобильная-версия-android)
-[![Release](https://img.shields.io/badge/Релиз-v1.0.0-1E293B?logo=github&logoColor=00E676)](https://github.com/joycecurcirt539-dot/MirrlyBench/releases)
 [![Language](https://img.shields.io/badge/Язык-RU_%7C_EN-1E293B?logo=translate&logoColor=26A5E4)](#4-мобильная-версия-android)
 [![Telegram](https://img.shields.io/badge/Telegram-@WhyOKyHb-1E293B?logo=telegram&logoColor=26A5E4)](https://t.me/WhyOKyHb)
 [![Engine](https://img.shields.io/badge/Ядро-mirrlyengine-1E293B?logo=rust&logoColor=DEA584)](https://github.com/joycecurcirt539-dot/mirrlyengine)
@@ -250,3 +258,15 @@ MirrlyBench/
 * **[Mirrly TG Proxy](https://github.com/joycecurcirt539-dot/Mirrly-TG-Proxy)**: Android-клиент локального прокси (`MTProto` / `SOCKS5`) на базе `libmirrlyengine.so`.
 * **[MirrlyGram](https://github.com/joycecurcirt539-dot/MirrlyGram)**: клиент Telegram для Android со встроенным `libmirrlyengine.so`.
 * **Официальный Telegram-канал**: [@WhyOKyHb](https://t.me/WhyOKyHb) (новости разработки и релизы).
+
+---
+
+## Динамика звёзд
+
+<a href="https://www.star-history.com/?repos=joycecurcirt539-dot%2FMirrlyBench&type=timeline&logscale=&releases=&legend=top-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=joycecurcirt539-dot/MirrlyBench&type=timeline&theme=dark&logscale&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=joycecurcirt539-dot/MirrlyBench&type=timeline&theme=light&logscale&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=joycecurcirt539-dot/MirrlyBench&type=timeline&logscale&legend=top-left" />
+ </picture>
+</a>
