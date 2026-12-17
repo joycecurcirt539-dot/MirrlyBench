@@ -1,0 +1,22 @@
+[package]
+name = "mirrlybench"
+version = "1.0.0"
+edition = "2021"
+authors = ["R1Xern (Mirrly Dev)"]
+description = "MirrlyBench - Cross-Platform PC & Android CLI Benchmark Runner for Proxy Engines"
+
+[[bin]]
+name = "mirrlybench"
+path = "src/main.rs"
+
+[dependencies]
+mirrlyengine = { path = "../../mirrlyengine", features = ["bench-cli"] }
+serde_json = "1.0"
+tokio-util = "0.7"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+panic = "abort"
+strip = true
